@@ -29,6 +29,7 @@ Each post folder has a Portuguese version (`README.md`) and an English version (
 
 | Date | Post | Topics |
 | --- | --- | --- |
+| 2026-12-14 | [61k tokens before the first word: what facet cuts](posts/contexto-que-voce-nao-ve) ([English](posts/contexto-que-voce-nao-ve/README.en.md)) | AI, tokens, Claude Code |
 | 2026-10-15 | [A writing assistant in the CMS that never publishes anything](posts/assistente-de-escrita-no-cms) ([English](posts/assistente-de-escrita-no-cms/README.en.md)) | AI, CMS, permissions |
 | 2026-10-15 | [Branches without touching production: the CMS feat, dev, main flow](posts/branches-sem-mexer-na-producao) ([English](posts/branches-sem-mexer-na-producao/README.en.md)) | git, branch flow, migrations |
 | 2026-10-15 | [Canonical and meta tags: what Google reads before it reads your text](posts/canonical-e-meta-tags) ([English](posts/canonical-e-meta-tags/README.en.md)) | SEO, CMS, Next.js |
