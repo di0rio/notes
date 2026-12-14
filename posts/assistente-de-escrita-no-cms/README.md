@@ -38,7 +38,7 @@ tem um `scripts/assistant-scope.check.ts` que confere quais arquivos o código d
 
 ## desligado por padrão
 
-o assistente só aparece se a variável `GEMINI_API_KEY` existir. sem ela, o painel é igual ao de antes. isso deixou mandar o código pra produção sem ligar a feature pra todo mundo de uma vez.
+o assistente só aparece se a variável `GEMINI_API_KEY` existir. sem ela, o painel é igual ao de antes. isso permitiu mandar o código pra produção sem ligar a feature pra todo mundo de uma vez.
 
 ## o que ficou em aberto
 

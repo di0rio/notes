@@ -8,7 +8,7 @@ date: 2026-10-06
 
 ## tl;dr
 
-clicar entre as páginas das docs do [cd/ui](https://cd-ui.vercel.app) demorava pra responder. no meu computador tava tudo rápido, então eu não via. quem mostrou o problema foi o próprio `next build`: **todas as rotas eram dinâmicas** e iam pro navegador com `no-store`. a causa era uma linha no layout raiz, que lia o idioma de um **cookie**. quando o idioma virou um **segmento da rota** (`/[locale]/...`), todas as páginas viraram estáticas, com cache de CDN. o lazy load da busca, que eu achei que ia ajudar, economizou só uns 4 KB.
+clicar entre as páginas das docs do [cd/ui](https://cd-ui.di0rio.dev) demorava pra responder. no meu computador tava tudo rápido, então eu não via. quem mostrou o problema foi o próprio `next build`: **todas as rotas eram dinâmicas** e iam pro navegador com `no-store`. a causa era uma linha no layout raiz, que lia o idioma de um **cookie**. quando o idioma virou um **segmento da rota** (`/[locale]/...`), todas as páginas viraram estáticas, com cache de CDN. o lazy load da busca, que eu achei que ia ajudar, economizou só uns 4 KB.
 
 ## o sintoma
 

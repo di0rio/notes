@@ -6,7 +6,7 @@
 
 português e inglês · viram o blog do meu portfólio · com RSS
 
-[ler no site](https://cauadiorio.vercel.app/blog) · [RSS](https://cauadiorio.vercel.app/feed.xml) · [posts](#posts)
+[ler no site](https://di0rio.dev/blog) · [RSS](https://di0rio.dev/feed.xml) · [posts](#posts)
 
 **português** · [English](README.en.md)
 

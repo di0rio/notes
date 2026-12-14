@@ -118,7 +118,7 @@ o [ponytail](https://ponytail.dev/) é uma skill popular com a mesma ideia (cód
 - adicionei "escopo e localidade" e "quando minimal está errado" (precauções), exemplos curtos com antes/depois, seção de frontend (React, Next.js, Tailwind, i18n, acessibilidade) e formato de resposta curto;
 - **não** copiei os níveis de intensidade. pra quem usa no dia a dia eu não vi ganho real: pedir "mais enxuto" já resolve, e três modos viram mais uma coisa pro agente decidir. se eu sentir falta, volto.
 
-a lição que eu levo: minimal não é sinônimo de centralizado nem de "o menor número de caracteres". é o menor mudança correta, no menor escopo, no estilo que o projeto já usa.
+a lição que eu levo: minimal não é sinônimo de centralizado nem de "o menor número de caracteres". é a menor mudança correta, no menor escopo, no estilo que o projeto já usa.
 
 ## virou clean-code-ai
 

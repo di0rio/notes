@@ -92,6 +92,6 @@ de bônus, como a captura é script, cada vídeo existe nos **dois temas** com o
 - **ensaiar acha problema antes de gravar.** botão abaixo da dobra, clique no botão errado, tela vazia: tudo apareceu no ensaio, não no vídeo.
 - **revisar quadro a quadro é o passo que ninguém faz.** a piscada e o preview vazio passam batido assistindo em velocidade normal.
 - **se a demo mostra um bug, o bug é do produto.** corrigir no projeto deixou o vídeo honesto e o cd/ui melhor.
-- **não acelerar a ação principal.** o vídeo do cd/ui baixou de 58 para 49 segundos encurtando pausas, sem acelerar nada.
+- **não acelerar a ação principal.** encurtar pausas tirou 9 segundos de uma versão do vídeo do cd/ui, sem acelerar nada.
 
-a skill está no meu repositório de skills: [github.com/di0rio/cd-skills](https://github.com/di0rio/cd-skills/tree/main/skills/portfolio-demo). os vídeos estão nos estudos de caso do [cd/ui](https://cauadiorio.vercel.app/projetos/cd-ui), do [converter-hub](https://cauadiorio.vercel.app/projetos/converter-hub) e do [sentinel-forge](https://cauadiorio.vercel.app/projetos/sentinel-forge).
+a skill está no meu repositório de skills: [github.com/di0rio/cd-skills](https://github.com/di0rio/cd-skills/tree/main/skills/portfolio-demo). os vídeos estão nos estudos de caso do [cd/ui](https://di0rio.dev/projetos/cd-ui), do [converter-hub](https://di0rio.dev/projetos/converter-hub) e do [sentinel-forge](https://di0rio.dev/projetos/sentinel-forge).

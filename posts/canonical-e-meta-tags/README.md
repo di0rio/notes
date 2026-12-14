@@ -43,7 +43,7 @@ antes, o editor de artigo só deixava mudar título, descrição e endereço num
 - na esquerda, os campos: resumo, título pro Google, descrição, palavras-chave, endereço, endereços antigos e URL canônica;
 - na direita, uma prévia ao vivo de como o artigo aparece no Google, no link compartilhado e no card do blog.
 
-a prévia foi o que fez eu entender de verdade. você digita a descrição e vê ela cortando no Google quando passa do tamanho. fica muito mais claro do que ler sobre isso.
+a prévia foi o que me fez entender de verdade. você digita a descrição e vê ela cortando no Google quando passa do tamanho. fica muito mais claro do que ler sobre isso.
 
 os **endereços antigos** também têm a ver com canonical: quando você muda o endereço de um artigo, o antigo não pode simplesmente quebrar. ele continua levando pro novo, e a canonical aponta só pro novo.
 

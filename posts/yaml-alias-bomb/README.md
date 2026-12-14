@@ -170,4 +170,4 @@ não é bonito confiar em `recover` pra lidar com bug de biblioteca, mas pra uma
 - **fuzz acha o que eu não penso em testar.** o panic do go-yaml eu jamais teria escrito como caso de teste.
 - o commit com tudo isso (`fix(security): reject YAML alias bombs, bound state and input, sanitize output`) também limitou o estado do motor e a leitura do replay, mas isso fica pra outro post.
 
-o código está em [di0rio/sentinel-forge](https://github.com/di0rio/sentinel-forge), no branch `feat/log-parsers`.
+o código está em [di0rio/sentinel-forge](https://github.com/di0rio/sentinel-forge) e entrou no [PR #1](https://github.com/di0rio/sentinel-forge/pull/1).

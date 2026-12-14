@@ -44,4 +44,4 @@ na release eu uso **Create a merge commit**. se eu fizesse squash, a `main` ganh
 
 ## o que eu ainda não sei
 
-sinceramente, eu ainda não tenho um jeito próprio de decidir o que é certo nisso tudo. muito do que tá aqui eu segui do jeito que o Luan faz, e fui entendendo o porquê enquanto fazia. mas fazer na prática foi o que fez a teoria parar de ser teoria.
+eu ainda não tenho um jeito próprio de decidir o que é certo nisso tudo. muito do que tá aqui eu segui do jeito que o Luan faz, e fui entendendo o porquê enquanto fazia. mas fazer na prática foi o que fez a teoria parar de ser teoria.

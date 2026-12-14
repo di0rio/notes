@@ -8,7 +8,7 @@ date: 2026-10-03
 
 ## tl;dr
 
-os estudos de caso do meu portfólio têm prints com **rótulos numerados, setas e contornos** apontando pra o que importa. eu não desenho isso em editor de imagem: um script em Playwright abre o app **de verdade** no Edge, injeta um overlay (SVG + divs) por cima da página e tira a captura com `deviceScaleFactor: 3`, o que dá uma imagem 3840x2160. os prints antigos estavam borrados porque eu espremia uma página de 1280px numa coluna de 608px. a correção não foi só mais pixels: foi capturar com mais densidade, mostrar a mídia mais larga e deixar clicar pra abrir no tamanho real.
+os estudos de caso do meu portfólio têm prints com **rótulos numerados, setas e contornos** apontando pro que importa. eu não desenho isso em editor de imagem: um script em Playwright abre o app **de verdade** no Edge, injeta um overlay (SVG + divs) por cima da página e tira a captura com `deviceScaleFactor: 3`, o que dá uma imagem 3840x2160. os prints antigos estavam borrados porque eu espremia uma página de 1280px numa coluna de 608px. a correção não foi só mais pixels: foi capturar com mais densidade, mostrar a mídia mais larga e deixar clicar pra abrir no tamanho real.
 
 ## o problema
 

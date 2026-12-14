@@ -1,6 +1,6 @@
 ---
 title: como o sentinel-forge acha força bruta num auth.log de verdade
-description: do log do sshd até uma detecção que se explica - parser, evento normalizado, regra AUTH-001 e janela deslizante por IP
+description: do log do sshd até uma detecção que se explica: parser, evento normalizado, regra AUTH-001 e janela deslizante por IP
 date: 2026-10-03
 ---
 
@@ -116,7 +116,7 @@ quando o limiar é atingido, a detecção abre. se os acertos continuam chegando
 
 ## a saída: detecção que se explica
 
-esse é o resultado real de `go run ./cmd/sentinelforge replay --format sshd --year 2026 fixtures/authentication/auth.log`, rodado no branch `feat/log-parsers`:
+esse é o resultado real de `go run ./cmd/sentinelforge replay --format sshd --year 2026 fixtures/authentication/auth.log`, rodado na branch `feat/log-parsers`:
 
 ```text
 SentinelForge Detection Engine
@@ -187,4 +187,4 @@ a linha `Failed password for invalid user ...` continua sendo `authentication_fa
 - **detecção sem explicação é só um número.** mostrar regra, grupo, janela e limiar faz o alerta ser conferível.
 - **log real tem armadilha.** o par `Invalid user` / `Failed password for invalid user` só aparece quando você olha um `auth.log` de verdade, não um evento inventado.
 
-o código está em [di0rio/sentinel-forge](https://github.com/di0rio/sentinel-forge), no branch `feat/log-parsers`.
+o código está em [di0rio/sentinel-forge](https://github.com/di0rio/sentinel-forge) e entrou no [PR #1](https://github.com/di0rio/sentinel-forge/pull/1).

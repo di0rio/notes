@@ -59,4 +59,4 @@ the tic catalog got a new section, the tics that survive a first revision. almos
 - AI gets the generic developer tone right, not mine. it only gets close when it reads what I've already written.
 - the line about AI in my bio is one I wrote, after turning down three options. the skill helped clean up the rest and helped me see why its versions didn't sound like me.
 
-the skill lives in my skills repository: [github.com/di0rio/cd-skills](https://github.com/di0rio/cd-skills/tree/main/skills/humanizar), and on the [/skills](https://cauadiorio.vercel.app/en/skills) page of my portfolio.
+the skill lives in my skills repository: [github.com/di0rio/cd-skills](https://github.com/di0rio/cd-skills/tree/main/skills/humanizar), and on the [skills site](https://cd-skills.di0rio.dev).

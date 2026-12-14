@@ -1,6 +1,6 @@
 ---
 title: how sentinel-forge finds brute force in a real auth.log
-description: from the sshd log to an explainable detection - parser, normalized event, the AUTH-001 rule and a sliding window per IP
+description: from the sshd log to an explainable detection: parser, normalized event, the AUTH-001 rule and a sliding window per IP
 date: 2026-10-03
 ---
 
@@ -187,4 +187,4 @@ that's why the replay above has 25 events but only 14 count toward the detection
 - **a detection without an explanation is just a number.** showing rule, group, window and threshold makes the alert checkable.
 - **real logs have traps.** the `Invalid user` / `Failed password for invalid user` pair only shows up when you look at a real `auth.log`, not an invented event.
 
-the code is at [di0rio/sentinel-forge](https://github.com/di0rio/sentinel-forge), on the `feat/log-parsers` branch.
+the code is at [di0rio/sentinel-forge](https://github.com/di0rio/sentinel-forge) and landed in [PR #1](https://github.com/di0rio/sentinel-forge/pull/1).

@@ -74,4 +74,4 @@ the Portuguese page points canonical to itself, the English one too, and both sa
 
 ## what I take from this
 
-SEO looked like a marketing thing, kind of magic. in practice it's very concrete: telling Google which address is the right one, what to show in the result and what to show when someone shares it. the rest is writing a good text.
+SEO looked like a marketing thing, kind of magic. in practice it's very concrete: telling Google which address is the right one, what to show in the result and what to show when someone shares it. the rest is writing good text.

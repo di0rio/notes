@@ -92,6 +92,6 @@ as a bonus, since capture is a script, every video exists in **both themes** wit
 - **rehearsing finds problems before recording.** a button below the fold, a click on the wrong button, an empty screen: all of it showed up in the rehearsal, not in the video.
 - **reviewing frame by frame is the step nobody does.** the flicker and the empty preview slip by at normal speed.
 - **if the demo shows a bug, the bug belongs to the product.** fixing it in the project kept the video honest and made cd/ui better.
-- **don't speed up the main action.** the cd/ui video went from 58 to 49 seconds by shortening pauses, without speeding anything up.
+- **don't speed up the main action.** shortening pauses cut 9 seconds from one version of the cd/ui video, without speeding anything up.
 
-the skill lives in my skills repository: [github.com/di0rio/cd-skills](https://github.com/di0rio/cd-skills/tree/main/skills/portfolio-demo). the videos are in the case studies for [cd/ui](https://cauadiorio.vercel.app/en/projetos/cd-ui), [converter-hub](https://cauadiorio.vercel.app/en/projetos/converter-hub) and [sentinel-forge](https://cauadiorio.vercel.app/en/projetos/sentinel-forge).
+the skill lives in my skills repository: [github.com/di0rio/cd-skills](https://github.com/di0rio/cd-skills/tree/main/skills/portfolio-demo). the videos are in the case studies for [cd/ui](https://di0rio.dev/en/projetos/cd-ui), [converter-hub](https://di0rio.dev/en/projetos/converter-hub) and [sentinel-forge](https://di0rio.dev/en/projetos/sentinel-forge).

@@ -44,4 +44,4 @@ on the release I use **Create a merge commit**. if I squashed, `main` would get 
 
 ## what I still don't know
 
-honestly, I don't have my own way of deciding what's right in all of this yet. a lot of what's here I followed from the way Luan does it, and I understood the why while doing it. but doing it in practice is what made the theory stop being theory.
+I don't have my own way of deciding what's right in all of this yet. a lot of what's here I followed from the way Luan does it, and I understood the why while doing it. but doing it in practice is what made the theory stop being theory.

@@ -59,4 +59,4 @@ o catálogo de tiques ganhou uma seção nova, a dos que sobrevivem à primeira 
 - a IA acerta o tom genérico de dev, não o meu. ela só chega perto quando lê o que eu já escrevi.
 - a frase sobre IA na bio quem escreveu fui eu, depois de recusar três opções. a skill ajudou a limpar o resto e a entender por que as versões dela não soavam como eu.
 
-a skill tá no meu repositório de skills: [github.com/di0rio/cd-skills](https://github.com/di0rio/cd-skills/tree/main/skills/humanizar), e na página [/skills](https://cauadiorio.vercel.app/skills) do portfólio.
+a skill tá no meu repositório de skills: [github.com/di0rio/cd-skills](https://github.com/di0rio/cd-skills/tree/main/skills/humanizar), e na página [site de skills](https://cd-skills.di0rio.dev).

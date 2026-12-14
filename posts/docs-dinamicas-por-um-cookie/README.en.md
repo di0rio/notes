@@ -8,7 +8,7 @@ date: 2026-10-06
 
 ## tl;dr
 
-clicking between pages in the [cd/ui](https://cd-ui.vercel.app) docs felt slow to respond. on my machine everything was fast, so I didn't see it. what showed the problem was `next build` itself: **every route was dynamic** and went to the browser with `no-store`. the cause was one line in the root layout that read the locale from a **cookie**. once the locale became a **route segment** (`/[locale]/...`), every page turned static and CDN-cached. lazy-loading the search, which I thought would help, saved only about 4 KB.
+clicking between pages in the [cd/ui](https://cd-ui.di0rio.dev) docs felt slow to respond. on my machine everything was fast, so I didn't see it. what showed the problem was `next build` itself: **every route was dynamic** and went to the browser with `no-store`. the cause was one line in the root layout that read the locale from a **cookie**. once the locale became a **route segment** (`/[locale]/...`), every page turned static and CDN-cached. lazy-loading the search, which I thought would help, saved only about 4 KB.
 
 ## the symptom
 

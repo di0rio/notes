@@ -170,4 +170,4 @@ relying on `recover` to handle a library bug isn't pretty, but for a tool that r
 - **fuzzing finds what I don't think to test.** I would never have written the go-yaml panic as a test case.
 - the commit with all of this (`fix(security): reject YAML alias bombs, bound state and input, sanitize output`) also capped the engine's state and the replay input, but that's for another post.
 
-the code is at [di0rio/sentinel-forge](https://github.com/di0rio/sentinel-forge), on the `feat/log-parsers` branch.
+the code is at [di0rio/sentinel-forge](https://github.com/di0rio/sentinel-forge) and landed in [PR #1](https://github.com/di0rio/sentinel-forge/pull/1).
