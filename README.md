@@ -29,6 +29,7 @@ cada pasta tem o texto em português (`README.md`) e em inglês (`README.en.md`)
 
 | data | post | tema |
 | --- | --- | --- |
+| 2026-12-23 | [8 dos meus 14 clipes abriam quebrados, e era o tamanho do arquivo](posts/clipes-corrompidos-no-instant-replay) ([en](posts/clipes-corrompidos-no-instant-replay/README.en.md)) | vídeo, MP4, Rust |
 | 2026-12-14 | [61 mil tokens antes da primeira palavra: o que o facet corta](posts/contexto-que-voce-nao-ve) ([en](posts/contexto-que-voce-nao-ve/README.en.md)) | IA, tokens, Claude Code |
 | 2026-10-15 | [um assistente de escrita no CMS que nunca publica nada](posts/assistente-de-escrita-no-cms) ([en](posts/assistente-de-escrita-no-cms/README.en.md)) | IA, CMS, permissões |
 | 2026-10-15 | [branches sem mexer na produção: o fluxo feat, dev, main do CMS](posts/branches-sem-mexer-na-producao) ([en](posts/branches-sem-mexer-na-producao/README.en.md)) | git, fluxo de branches, migrations |
